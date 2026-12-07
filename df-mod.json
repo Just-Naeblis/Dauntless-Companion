@@ -1,0 +1,18 @@
+{
+  "title": "Dauntless Companion",
+  "about": "Behemoth health bars with stagger, enrage and aethercharge. Lifetime Hunt Stats per weapon, a build finder, and builds you can save, share and pin. Optional gameplay tweaks. Needs borderless or windowed mode.",
+  "keys": [
+    [
+      "F1",
+      "Open the overlay"
+    ],
+    [
+      "F2",
+      "Move mode (move and resize the bars)"
+    ],
+    [
+      "F4",
+      "Clears active health bars and pinned builds"
+    ]
+  ]
+}

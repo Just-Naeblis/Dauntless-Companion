@@ -1,0 +1,322 @@
+# Behemoth info: names and part names, grouped by behemoth.
+# Changes show up in game upon saving, no restart needed.
+#
+#   id = Name              behemoth name on the health bar, e.g.  randall_normal = Randall the Vandal
+#   id Part = Name         part name on a part bar. A short id like habanero covers every version. Use * as the id for every behemoth.
+#                          A custom part name never gets " Leg" added.
+
+# ---Alyra---
+amber_normal = Alyra
+amber FrontRight = Right Wing
+amber FrontLeft = Left Wing
+amber BackRight = Right Leg
+amber BackLeft = Left Leg
+
+# ---Boreus---
+host_normal = Boreus
+host_alpha = Dreadfrost Boreus
+host_heroic = Dreadfrost Boreus (Heroic)
+host_beta = Lesser Boreus
+host_radiant = Lightbound Boreus
+host FrontLeft = Left Arm
+host FrontRight = Right Arm
+host BackLeft = Left Leg
+host BackRight = Right Leg
+
+# ---Charrogg---
+sq_sally_normal = Charrogg
+sq_sally_alpha = Firebrand Charrogg
+sq_sally_heroic = Firebrand Charrogg (Heroic)
+sq_sally_terrogg = Sporestruck Charrogg
+sq_sally FrontRight = Right Leg
+sq_sally FrontLeft = Left Leg
+sq_sally BackRight = Rear Right Leg
+sq_sally BackLeft = Rear Left Leg
+
+# ---Drask---
+fulgar_normal = Drask
+fulgar_alpha = Thunderdeep Drask
+fulgar_beta = Lesser Drask
+fulgar_umbral = Shadowtouched Drask
+dummy_fulgar = Training Dummy Drask
+fulgar BackLeft = Rear Left Leg
+fulgar BackRight = Rear Right Leg
+fulgar FrontRight = Right Leg
+fulgar FrontLeft = Left Leg
+
+# ---Embermane---
+lerawr_alpha = Bloodfire Embermane
+lerawr_heroic = Bloodfire Embermane (Heroic)
+lerawr_normal = Embermane
+lerawr_beta = Lesser Embermane
+lerawr FrontRight = Right Paw
+lerawr FrontLeft = Left Paw
+lerawr BackRight = Rear Right Paw
+lerawr BackLeft = Rear Left Paw
+
+# ---Fenroar---
+terramane_normal = Fenroar
+terramane_alpha = Earthshaper Fenroar
+terramane FrontRight = Right Paw
+terramane FrontLeft = Left Paw
+terramane BackRight = Rear Right Paw
+terramane BackLeft = Rear Left Paw
+
+# ---Frostwulf---
+aq_wolf_frost = Frostwulf
+aq_wolf FrontRight = Right Paw
+aq_wolf FrontLeft = Left Paw
+aq_wolf BackRight = Rear Right Paw
+aq_wolf BackLeft = Rear Left Paw
+
+# ---Gnasher---
+mcbeaver_frost = Deepfrost Gnasher
+mcbeaver_blaze = Flameborn Gnasher
+mcbeaver_normal = Gnasher
+mcbeaver_beta = Lesser Gnasher
+mcbeaver_alpha = Ragetail Gnasher
+mcbeaver_heroic = Ragetail Gnasher (Heroic)
+mcbeaver FrontRight = Right Hand
+mcbeaver FrontLeft = Left Hand
+mcbeaver BackRight = Right Leg
+mcbeaver BackLeft = Left Leg
+
+# ---Hellion---
+lavaroller_normal = Hellion
+lavaroller_alpha = Scorchstone Hellion
+lavaroller_heroic = Scorchstone Hellion (Heroic)
+lavaroller FrontRight = Right Hand
+lavaroller FrontLeft = Left Hand
+lavaroller BackRight = Right Leg
+lavaroller BackLeft = Left Leg
+
+# ---Kharabak---
+scissors_normal = Kharabak
+scissors_alpha = Razorwing Kharabak
+scissors_heroic = Razorwing Kharabak (Heroic)
+scissors FrontRight = Right Claw
+scissors FrontLeft = Left Claw
+scissors BackRight = Right Leg
+scissors BackLeft = Left Leg
+
+# ---Koshai---
+paper_normal = Koshai
+paper_heroic = Koshai (Heroic)
+paper_radiant = Lightbound Koshai
+paper_umbral = Shadowtouched Koshai
+paper FrontRight = Right Leg
+paper FrontLeft = Left Leg
+paper BackRight = Rear Right Leg
+paper BackLeft = Rear Left Leg
+paper ANTLERS = Antlers
+
+# ---Nayzaga---
+electroquill_normal = Nayzaga
+electroquill_umbral = Shadowtouched Nayzaga
+electroquill_alpha = Shockjaw Nayzaga
+electroquill_heroic = Shockjaw Nayzaga (Heroic)
+electroquill HeadRight = Head
+electroquill FrontRight = Right Leg
+electroquill FrontLeft = Left Leg
+electroquill BackRight = Rear Right Leg
+electroquill BackLeft = Rear Left Leg
+
+# ---Pangar---
+mcrollin_alpha = Frostback Pangar
+mcrollin_heroic = Frostback Pangar (Heroic)
+mcrollin_normal = Pangar
+mcrollin FrontRight = Right Hand
+mcrollin FrontLeft = Left Hand
+mcrollin BackRight = Right Leg
+mcrollin BackLeft = Left Leg
+
+# ---Phaelanx---
+habanero_normal = Phaelanx
+habanero FrontLeft = Left Wing
+habanero FrontRight = Right Wing
+habanero BackRight = Right Leg
+habanero BackLeft = Left Leg
+
+# ---Quillshot---
+bullseye_alpha = Deadeye Quillshot
+bullseye_heroic = Deadeye Quillshot (Heroic)
+bullseye_blaze = Flameborn Quillshot
+bullseye_beta = Lesser Quillshot
+bullseye_normal = Quillshot
+bullseye HeadRight = Right Horn
+bullseye HeadLeft = Left Horn
+bullseye FrontRight = Right Leg
+bullseye FrontLeft = Left Leg
+bullseye BackRight = Rear Right Leg
+bullseye BackLeft = Rear Left Leg
+
+# ---Rezakiri---
+bugbear_blaze = Flameborn Rezakiri
+bugbear_normal = Rezakiri
+bugbear FrontRight = Right Leg
+bugbear FrontLeft = Left Leg
+bugbear BackRight = Rear Right Leg
+bugbear BackLeft = Rear Left Leg
+
+# ---Riftstalker---
+shadowcat_normal = Riftstalker
+shadowcat_normal_heroic = Riftstalker (Heroic)
+shadowcat FrontRight = Right Leg
+shadowcat FrontLeft = Left Leg
+shadowcat BackRight = Rear Right Leg
+shadowcat BackLeft = Rear Left Leg
+
+# ---Sahvyt---
+mantis_normal = Sahvyt
+mantis FrontRight = Right Sickle
+mantis FrontLeft = Left Sickle
+mantis BackRight = Right Leg
+mantis BackLeft = Left Leg
+
+# ---Shrike---
+moonface_alpha = Moonreaver Shrike
+moonface_heroic = Moonreaver Shrike (Heroic)
+moonface_normal = Shrike
+moonface FrontRight = Right Wing
+moonface FrontLeft = Left Wing
+moonface BackRight = Right Leg
+moonface BackLeft = Left Leg
+
+# ---Shrowd---
+crowbear_alpha = Bloodshot Shrowd
+crowbear_alpha_clone = Bloodshot Shrowd Clone
+crowbear_normal = Shrowd
+crowbear_normal_clone = Shrowd Clone
+crowbear FrontRight = Right Wing
+crowbear FrontLeft = Left Wing
+crowbear BackRight = Right Leg
+crowbear BackLeft = Left Leg
+
+# ---Skarn---
+sq_ice_rock = Deepfrost Skarn
+sq_rock_alpha = Rockfall Skarn
+sq_rock_heroic = Rockfall Skarn (Heroic)
+sq_rock_normal = Skarn
+sq_rock FrontRight = Right Leg
+sq_rock FrontLeft = Left Leg
+sq_rock BackRight = Rear Right Leg
+sq_rock BackLeft = Rear Left Leg
+sq_ice_rock FrontRight = Right Leg
+sq_ice_rock FrontLeft = Left Leg
+sq_ice_rock BackRight = Rear Right Leg
+sq_ice_rock BackLeft = Rear Left Leg
+
+# ---Skraev---
+snowflake_normal_new = Skraev
+snowflake_alpha = Winterhorn Skraev
+snowflake_heroic = Winterhorn Skraev (Heroic)
+snowflake_alpha_oneeye = Kaltauga
+snowflake FrontRight = Right Wing
+snowflake FrontLeft = Left Wing
+snowflake BackRight = Right Leg
+snowflake BackLeft = Left Leg
+
+# ---Stormclaw---
+shockmane_normal = Stormclaw
+shockmane_alpha = Tempestborne Stormclaw
+shockmane_heroic = Tempestborne Stormclaw (Heroic)
+shockmane FrontRight = Right Paw
+shockmane FrontLeft = Left Paw
+shockmane BackRight = Rear Right Paw
+shockmane BackLeft = Rear Left Paw
+
+# ---Valomyr---
+sq_salt_normal = Valomyr
+sq_salt_normal_heroic = Valomyr (Heroic)
+sq_salt FrontRight = Right Leg
+sq_salt FrontLeft = Left Leg
+sq_salt BackRight = Rear Right Leg
+sq_salt BackLeft = Rear Left Leg
+sq_salt horns = Horn
+
+# ---Malkarion (Escalation Keystone)---
+thunderbird_normal = Malkarion
+thunderbird_trials = Malkarion (Trials)
+thunderbird_heroic = Stormrider Malkarion
+thunderbird FrontRight = Right Wing
+thunderbird FrontLeft = Left Wing
+thunderbird BackRight = Right Leg
+thunderbird BackLeft = Left Leg
+
+# ---Torgadoro (Escalation Keystone)---
+armstrong_normal = Torgadoro
+armstrong_heroic = Landbreaker Torgadoro
+armstrong FrontRight = Right Arm
+armstrong FrontLeft = Left Arm
+armstrong BackRight = Right Leg
+armstrong BackLeft = Left Leg
+armstrong ArmourRight = Right Gauntlet
+armstrong ArmourLeft = Left Gauntlet
+
+# ---Thrax (Escalation Keystone)---
+randall_normal = Thrax
+randall_heroic = Feareater Thrax
+randall FrontRight = Right Leg
+randall FrontLeft = Left Leg
+randall BackRight = Rear Right Leg
+randall BackLeft = Rear Left Leg
+
+# ---Agarus (Escalation Keystone)---
+funguy_normal = Agarus
+funguy_heroic = Blightbringer Agarus
+funguy FrontRight = Bludgeon Arm
+funguy FrontLeft = Vine Arm
+funguy Tail = Trunk
+funguy Mushroom1 = Mushroom 1
+funguy Mushroom2 = Mushroom 2
+funguy Mushroom3 = Mushroom 3
+
+# ---Urska (Escalation Keystone)---
+mint_normal = Urska
+mint_heroic = Bonechiller Urska
+mint FrontRight = Right Paw
+mint FrontLeft = Left Paw
+mint BackRight = Rear Right Paw
+mint BackLeft = Rear Left Paw
+
+# ---Chronovore (Escalation Keystone)---
+glitter_normal = Chronovore
+glitter_heroic = Soulreaper Chronovore
+glitter FrontRight = Right Wing
+glitter FrontLeft = Left Wing
+
+# --------------- Name Fallback ---------------
+# Short ids. They name the Hunt Stats Kills list and any behemoth
+# variant not listed above. A full id listed above always wins.
+
+amber = Alyra
+host = Boreus
+sally = Charrogg
+fulgar = Drask
+lerawr = Embermane
+terramane = Fenroar
+wolf = Frostwulf
+mcbeaver = Gnasher
+lavaroller = Hellion
+scissors = Kharabak
+paper = Koshai
+electroquill = Nayzaga
+mcrollin = Pangar
+habanero = Phaelanx
+bullseye = Quillshot
+bugbear = Rezakiri
+shadowcat = Riftstalker
+mantis = Sahvyt
+moonface = Shrike
+crowbear = Shrowd
+rock = Skarn
+snowflake = Skraev
+shockmane = Stormclaw
+salt = Valomyr
+
+thunderbird = Malkarion
+armstrong = Torgadoro
+randall = Thrax
+mint = Urska
+funguy = Agarus
+glitter = Chronovore
